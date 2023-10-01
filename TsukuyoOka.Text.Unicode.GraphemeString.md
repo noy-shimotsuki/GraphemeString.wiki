@@ -33,7 +33,7 @@ public sealed class GraphemeString : IEquatable<GraphemeString>, IComparable<Gra
 
 ### <a id="TsukuyoOka_Text_Unicode_GraphemeString__ctor_System_String_"></a>GraphemeString\(string\)
 
-Initializes a new instance of the <xref href="TsukuyoOka.Text.Unicode.GraphemeString" data-throw-if-not-resolved="false"></xref> structure to the value indicated by a specified
+Initializes a new instance of the [GraphemeString](TsukuyoOka.Text.Unicode.GraphemeString) structure to the value indicated by a specified
 <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/reference-types">string</a>.
 
 ```csharp
@@ -48,7 +48,7 @@ The string.
 
 ### <a id="TsukuyoOka_Text_Unicode_GraphemeString__ctor_System_String_System_Int32_System_Int32_"></a>GraphemeString\(string, int, int\)
 
-Initializes a new instance of the <xref href="TsukuyoOka.Text.Unicode.GraphemeString" data-throw-if-not-resolved="false"></xref> structure to the value indicated by a specified
+Initializes a new instance of the [GraphemeString](TsukuyoOka.Text.Unicode.GraphemeString) structure to the value indicated by a specified
 <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/reference-types">string</a>,
 a starting character position within that string, and a length.
 
@@ -76,7 +76,7 @@ The number of characters within value to use.
 
 ### <a id="TsukuyoOka_Text_Unicode_GraphemeString__ctor_System_String_System_Range_"></a>GraphemeString\(string, Range\)
 
-Initializes a new instance of the <xref href="TsukuyoOka.Text.Unicode.GraphemeString" data-throw-if-not-resolved="false"></xref> structure to the value indicated by a specified
+Initializes a new instance of the [GraphemeString](TsukuyoOka.Text.Unicode.GraphemeString) structure to the value indicated by a specified
 <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/reference-types">string</a>, and a range within that string.
 
 ```csharp
@@ -113,7 +113,7 @@ public int CharLength { get; }
 
 ### <a id="TsukuyoOka_Text_Unicode_GraphemeString_Empty"></a>Empty
 
-Represents the empty <xref href="TsukuyoOka.Text.Unicode.GraphemeString" data-throw-if-not-resolved="false"></xref>.
+Represents the empty [GraphemeString](TsukuyoOka.Text.Unicode.GraphemeString).
 
 ```csharp
 public static GraphemeString Empty { get; }
